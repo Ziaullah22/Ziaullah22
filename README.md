@@ -24,15 +24,31 @@ The owner fills in one page about the business once, and every new message gets 
 
 ### More projects in private repositories
 
-These repositories are private because the code belongs to clients or employers, so here is what each one does.
+These repositories are private because the code belongs to clients or employers, so the pictures below are redrawn from the real screens with demo data.
 
-**Bizfronter, a work portal and Android app for a sales team.** Staff log in to a dashboard with their call logs and recordings, analytics charts, team chat, updates and a place to report issues. Admins manage users and organizations, approve access requests, see the login history of every session and can log anyone out remotely. Background jobs track activity and clean up old sessions, and the phone app gets push notifications through Firebase. Built with React, React Native, Node.js, Express, MongoDB and Socket.io.
+#### Bizfronter, call analytics for a sales team
 
-**Ghomo Phiro Pakistan, a tour booking platform (final year project).** Tour companies list their packages and travellers book them, pay online with JazzCash, Easypaisa or Stripe, leave reviews and track their booking on a map. It has dashboards for users, companies and admins and an AI chat assistant, and a small Python service recommends tours that match what the traveller is looking for. Built with my university group using MongoDB, Express, React, Node.js, Flask and the OpenAI and Mistral APIs.
+<img src="assets/bizfronter.png" width="640" alt="Bizfronter call analytics dashboard">
 
-**HOTMESS, a nightlife and events platform in London.** I worked on a large production web app with a 3D globe of live venues, maps, events and tickets, profiles, chat, a marketplace and paid memberships with Stripe. Built with React, Supabase, Three.js and Mapbox and deployed on Vercel. I also made a Telegram bot for the team that collects answers with button menus and saves them to Google Sheets.
+Staff see every call with its recording and the customer's mood, plus the calls at risk of cancellation, calls with legal mentions and calls that need a follow-up, with daily charts. There is also team chat, update requests and issue reports. Admins manage users and organizations, approve access requests, see every login session and can log anyone out remotely. A React Native Android app gives the same view on the phone with push notifications. Built with React, React Native, Node.js, Express, MongoDB and Socket.io.
 
-**Bizpop website and blog admin panel (HyperAI Solutions).** A Next.js website for the Bizpop app with a knowledge base, media page, contact form with email through Mailgun and its own visitor analytics. Next to it, an admin panel in Next.js and TypeScript where the team writes and publishes blog posts for the HyperAI and Bizpop sites, with images stored on Cloudinary.
+#### Ghomo Phiro Pakistan, a tour booking platform (final year project)
+
+<img src="assets/ghomo.png" width="640" alt="Ghomo Phiro Pakistan packages page">
+
+Tour companies list their packages and travellers book them, pay online with JazzCash, Easypaisa or Stripe, leave reviews and track their booking on a map. It has dashboards for users, companies and admins and an AI chat assistant, and a small Python service recommends tours that match what the traveller is looking for. Built with my university group using MongoDB, Express, React, Node.js, Flask and the OpenAI and Mistral APIs.
+
+#### HOTMESS, a nightlife and events app in London
+
+<img src="assets/hotmess.png" width="640" alt="HOTMESS app screens">
+
+I worked on a large production app with a 3D globe of live venues, events and tickets, a live radio, profiles, chat, a shop and paid memberships with Stripe. Built with React, Supabase, Three.js and Mapbox and deployed on Vercel. I also made a Telegram bot for the team that collects answers with button menus and saves them to Google Sheets.
+
+#### Bizpop, the website for a business credit app (HyperAI Solutions)
+
+<img src="assets/bizpop.png" width="640" alt="Bizpop website">
+
+A Next.js site where business owners learn about the app, read the knowledge center and media pages and sign up to see their business score, with a contact form that sends email through Mailgun and its own visitor analytics. Next to it, an admin panel in Next.js and TypeScript where the team writes and publishes blog posts for the HyperAI and Bizpop sites, with images stored on Cloudinary.
 
 ### Tools I use most
 
