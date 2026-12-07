@@ -46,7 +46,9 @@ I worked on a large production app with a 3D globe of live venues, events and ti
 
 #### Bizpop, the website for a business credit app (HyperAI Solutions)
 
-<img src="assets/bizpop.png" width="640" alt="Bizpop website">
+<a href="https://www.bizpop.com/"><img src="assets/bizpop.png" width="640" alt="Bizpop website"></a>
+
+Live site: [bizpop.com](https://www.bizpop.com/)
 
 A Next.js site where business owners learn about the app, read the knowledge center and media pages and sign up to see their business score, with a contact form that sends email through Mailgun and its own visitor analytics. Next to it, an admin panel in Next.js and TypeScript where the team writes and publishes blog posts for the HyperAI and Bizpop sites, with images stored on Cloudinary.
 
